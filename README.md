@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/ShahArpanPratikkumar/mysql/tree/master/0020-valid-parentheses) |
 | [0038-count-and-say](https://github.com/ShahArpanPratikkumar/mysql/tree/master/0038-count-and-say) |
+| [0058-length-of-last-word](https://github.com/ShahArpanPratikkumar/mysql/tree/master/0058-length-of-last-word) |
 | [0115-distinct-subsequences](https://github.com/ShahArpanPratikkumar/mysql/tree/master/0115-distinct-subsequences) |
 | [0187-repeated-dna-sequences](https://github.com/ShahArpanPratikkumar/mysql/tree/master/0187-repeated-dna-sequences) |
 | [0318-maximum-product-of-word-lengths](https://github.com/ShahArpanPratikkumar/mysql/tree/master/0318-maximum-product-of-word-lengths) |
